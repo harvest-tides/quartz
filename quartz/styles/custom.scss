@@ -1,11 +1,10 @@
 @use "./variables.scss" as *;
 
 // put your custom CSS here!
-// Match custom Omni Infobox list styling (bulletless & right-aligned)
-// Match custom Omni Infobox list styling (bulletless & right-aligned)
-// Match custom Omni Infobox list styling (bulletless & right-aligned)
+// Match custom Omni Infobox list styling (bulletless, right-aligned & line breaks preserved)
 .infobox-row .infobox-value {
   text-align: right !important;
+  white-space: pre-line !important;
 
   ul.infobox-list {
     list-style: none !important;
