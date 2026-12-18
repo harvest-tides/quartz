@@ -3,7 +3,7 @@ import * as ExternalPlugin from "./.quartz/plugins"
 
 ExternalPlugin.Explorer({
   filterFn: (node) => {
-    const omit = new Set(["tags", "templates"]) // list folder names in lowercase
+    const omit = new Set(["tags", "infoboxes"]) // list folder names in lowercase
     return !omit.has(node.displayName.toLowerCase())
   },
 })
