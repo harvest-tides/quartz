@@ -1,29 +1,57 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
-// Match custom Omni Infobox list styling (bulletless, right-aligned & line breaks preserved)
-.infobox-row .infobox-value {
-  text-align: right !important;
-  white-space: pre-line !important;
+// 1. Typography & Base Text Size
+html,
+body {
+  font-size: 16px !important;
+}
 
-  ul.infobox-list {
-    list-style: none !important;
-    list-style-type: none !important;
-    padding-left: 0 !important;
-    margin: 0 !important;
+article p,
+article li {
+  font-size: 1.05rem !important;
+  line-height: 1.65 !important;
+}
+
+// 2. Unbold All Links (Articles, Popovers & Infoboxes)
+// :not(#_):not(#_) boosts specificity to 0,6,1 so it beats quartz-infobox-plugin (0,4,1)
+html body article a,
+html body .popover a,
+html body a.internal,
+html body a.external,
+html body .quartz-infobox .infobox a.internal:not(.infobox-tag):not(#_):not(#_),
+html body .quartz-infobox .infobox a.external:not(#_):not(#_),
+html body .quartz-infobox .infobox a.infobox-link:not(#_):not(#_) {
+  font-weight: 400 !important;
+}
+
+// 3. Omni Infobox Custom List & Line-Break Styling
+html body .quartz-infobox .infobox {
+  .infobox-value {
     text-align: right !important;
+    white-space: pre-line !important;
 
-    li {
+    ul.infobox-list,
+    ul,
+    ol {
+      white-space: normal !important;
       list-style: none !important;
       list-style-type: none !important;
       padding-left: 0 !important;
+      margin: 0 !important;
       text-align: right !important;
-    }
 
-    li::marker,
-    li::before {
-      content: none !important;
-      display: none !important;
+      li {
+        list-style: none !important;
+        list-style-type: none !important;
+        padding-left: 0 !important;
+        text-align: right !important;
+      }
+
+      li::marker,
+      li::before {
+        content: none !important;
+        display: none !important;
+      }
     }
   }
 }

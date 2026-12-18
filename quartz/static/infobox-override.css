@@ -1,0 +1,5 @@
+.quartz-infobox .infobox a.internal:not(.infobox-tag),
+.quartz-infobox .infobox a.external,
+.quartz-infobox .infobox a.infobox-link {
+  font-weight: 400 !important;
+}

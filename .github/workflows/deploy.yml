@@ -28,6 +28,8 @@ jobs:
         run: npm ci
       - name: Install Quartz Plugins
         run: npx quartz plugin install
+      - name: Unbold Infobox Links
+        run: sed -i 's/font-weight: 600 !important;/font-weight: 400 !important;/g' .quartz/plugins/quartz-infobox-plugin/dist/index.js .quartz/plugins/quartz-infobox-plugin/dist/components/index.js
       - name: Build Quartz
         run: npx quartz build
       - name: Upload artifact

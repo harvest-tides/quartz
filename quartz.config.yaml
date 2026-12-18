@@ -17,8 +17,8 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
-      header: Schibsted Grotesk
-      body: Source Sans Pro
+      header: Cinzel
+      body: EB Garamond
       code: IBM Plex Mono
     colors:
       lightMode:
@@ -107,7 +107,8 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: default
+      theme: Wikipedia
+      themeFonts: false
       mode: both
   - source: "@quartz-community/explicit-publish"
     enabled: false
