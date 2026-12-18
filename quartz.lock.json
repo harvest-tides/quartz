@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "plugins": {
+    "quartz-infobox-plugin": {
+      "source": "github:oilandrust/quartz-infobox-plugin",
+      "resolved": "https://github.com/oilandrust/quartz-infobox-plugin.git",
+      "commit": "54797a870d342e707ef6683c57b038a0d239f148",
+      "installedAt": "2026-12-18T17:08:09.557Z"
+    }
+  }
+}

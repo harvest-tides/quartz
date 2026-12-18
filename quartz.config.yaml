@@ -267,6 +267,14 @@ plugins:
       darkMode: auto
       exportPadding: 20
     order: 50
+  - source: github:oilandrust/quartz-infobox-plugin
+    enabled: true
+    options:
+      fallbackToNoteTags: true
+    order: 50
+    layout:
+      position: right
+      priority: 5
 layout:
   groups:
     toolbar:
