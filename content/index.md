@@ -1,5 +1,5 @@
 ---
-title: Welcome to My Digital Garden
+title: Everything About the Tea
 ---
 
-Hello! This is my new Quartz site.
+Under construction. Shoo shoo.
