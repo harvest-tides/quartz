@@ -106,6 +106,7 @@ plugins:
     order: 92
   - source: "@quartz-themes/core"
     enabled: true
+    order: 1
     options:
       theme: Wikipedia
       themeFonts: false

@@ -1,57 +1,33 @@
 @use "./variables.scss" as *;
 
-// 1. Typography & Base Text Size
-html,
-body {
-  font-size: 16px !important;
-}
-
+// 1. Slightly larger body text
 article p,
 article li {
   font-size: 1.05rem !important;
   line-height: 1.65 !important;
 }
 
-// 2. Unbold All Links (Articles, Popovers & Infoboxes)
-// :not(#_):not(#_) boosts specificity to 0,6,1 so it beats quartz-infobox-plugin (0,4,1)
-html body article a,
-html body .popover a,
-html body a.internal,
-html body a.external,
-html body .quartz-infobox .infobox a.internal:not(.infobox-tag):not(#_):not(#_),
-html body .quartz-infobox .infobox a.external:not(#_):not(#_),
-html body .quartz-infobox .infobox a.infobox-link:not(#_):not(#_) {
+// 2. Unbold article links
+article a {
   font-weight: 400 !important;
 }
 
-// 3. Omni Infobox Custom List & Line-Break Styling
-html body .quartz-infobox .infobox {
-  .infobox-value {
+// 3. Right-aligned, bulletless infobox lists with preserved line breaks
+.infobox-row .infobox-value {
+  text-align: right !important;
+  white-space: pre-line !important;
+
+  ul.infobox-list {
+    white-space: normal !important;
+    list-style: none !important;
+    padding-left: 0 !important;
+    margin: 0 !important;
     text-align: right !important;
-    white-space: pre-line !important;
 
-    ul.infobox-list,
-    ul,
-    ol {
-      white-space: normal !important;
+    li {
       list-style: none !important;
-      list-style-type: none !important;
       padding-left: 0 !important;
-      margin: 0 !important;
       text-align: right !important;
-
-      li {
-        list-style: none !important;
-        list-style-type: none !important;
-        padding-left: 0 !important;
-        text-align: right !important;
-      }
-
-      li::marker,
-      li::before {
-        content: none !important;
-        display: none !important;
-      }
     }
   }
 }
