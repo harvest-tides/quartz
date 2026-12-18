@@ -11,6 +11,7 @@ configuration:
   ignorePatterns:
     - private
     - templates
+    - Infoboxes/**
     - .obsidian
   theme:
     fontOrigin: googleFonts
@@ -152,6 +153,8 @@ plugins:
     enabled: true
   - source: "@quartz-community/explorer"
     enabled: true
+    options:
+      title: "THE TEA"
     layout:
       position: left
       priority: 50
