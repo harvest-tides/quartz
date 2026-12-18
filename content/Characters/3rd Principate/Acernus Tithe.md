@@ -1,0 +1,6 @@
+---
+tags:
+  - army
+  - noble
+  - ettoria
+---
