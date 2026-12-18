@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: The Tea
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -156,7 +156,7 @@ plugins:
   - source: "@quartz-community/explorer"
     enabled: true
     options:
-      title: "THE TEA"
+      title: "Explore"
     layout:
       position: left
       priority: 50
