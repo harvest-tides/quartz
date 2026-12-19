@@ -21,7 +21,7 @@ export default ((opts: Options) => {
         class={displayClass}
         data-api={opts.apiUrl}
         data-slug={fileData.slug as string}
-        data-title={opts.title ?? "Comments"}
+        data-title={opts.title ?? "Publick Correspondence"}
       ></div>
     )
   }
@@ -42,6 +42,7 @@ export default ((opts: Options) => {
 }
 #simple-comments textarea { min-height: 5.5rem; resize: vertical; }
 #simple-comments input:focus, #simple-comments textarea:focus { outline: none; border-color: var(--secondary); }
+#simple-comments input::placeholder, #simple-comments textarea::placeholder { color: var(--gray); opacity: 1; }
 #simple-comments button {
   align-self: flex-start; font: inherit; cursor: pointer; padding: 0.45rem 1rem;
   border-radius: 6px; border: 1px solid var(--secondary); background: var(--secondary); color: var(--light);
@@ -85,16 +86,16 @@ async function scInit() {
   root.textContent = ""
 
   var api = (root.dataset.api || "").replace(/\\/$/, "")
-  var heading = scEl("h3", null, root.dataset.title || "Comments")
+  var heading = scEl("h3", null, root.dataset.title || "Publick Correspondence")
   var list = scEl("div", "sc-list")
-  var status = scEl("div", "sc-status", "Loading comments...")
+  var status = scEl("div", "sc-status", "Receiving remonstrances...")
   root.appendChild(heading)
   root.appendChild(list)
   root.appendChild(status)
 
   var count = 0
   function updateHeading() {
-    heading.textContent = (root.dataset.title || "Comments") + (count ? " (" + count + ")" : "")
+    heading.textContent = (root.dataset.title || "Remarks") + (count ? " (" + count + ")" : "")
   }
 
   try {
@@ -103,21 +104,21 @@ async function scInit() {
     if (!res.ok) throw new Error(data.error || "Failed to load")
     count = data.comments.length
     data.comments.forEach(function (c) { list.appendChild(scRenderComment(c)) })
-    status.textContent = count ? "" : "No comments yet. Be the first!"
+    status.textContent = count ? "" : "No Gentleman or Lady hath yet deigned to honour us with their Reflections upon this Matter. Be the first to take up the Quill."
     status.className = count ? "sc-status" : "sc-status sc-empty"
     updateHeading()
   } catch (e) {
-    status.textContent = "Couldn't load comments."
+    status.textContent = "Our deliveryman has been eaten by his horse."
     status.className = "sc-status sc-error"
   }
 
   var form = document.createElement("form")
   var name = document.createElement("input")
-  name.type = "text"; name.placeholder = "Name (optional)"; name.maxLength = 50
+  name.type = "text"; name.placeholder = "Name thyself"; name.maxLength = 50
   try { name.value = localStorage.getItem("sc-name") || "" } catch (e) {}
 
   var body = document.createElement("textarea")
-  body.placeholder = "Write a comment..."; body.maxLength = 2000; body.required = true
+  body.placeholder = "Pray share your thoughts with civility and candour..."; body.maxLength = 2000; body.required = true
 
   var hpWrap = scEl("div", "sc-hp")
   hpWrap.setAttribute("aria-hidden", "true")
@@ -125,7 +126,7 @@ async function scInit() {
   hp.type = "text"; hp.name = "website"; hp.tabIndex = -1; hp.autocomplete = "off"
   hpWrap.appendChild(hp)
 
-  var btn = scEl("button", null, "Post comment")
+  var btn = scEl("button", null, "Publish and Be Damned")
   btn.type = "submit"
   var msg = scEl("div", "sc-status")
 
@@ -145,7 +146,7 @@ async function scInit() {
         body: JSON.stringify({ page: slug, name: name.value, body: body.value, website: hp.value }),
       })
       var d = await r.json()
-      if (!r.ok) throw new Error(d.error || "Something went wrong")
+      if (!r.ok) throw new Error(d.error || "Your right to speech has been rejected by the Revolutionary Vanguard.")
       if (d.comment) {
         list.appendChild(scRenderComment(d.comment))
         count += 1
@@ -157,7 +158,7 @@ async function scInit() {
       msg.textContent = ""
     } catch (e) {
       msg.className = "sc-status sc-error"
-      msg.textContent = e.message || "Couldn't post comment."
+      msg.textContent = e.message || "Your right to speech has been rejected by the Revolutionary Vanguard."
     }
     btn.disabled = false
   })

@@ -22,25 +22,25 @@ configuration:
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#faf8f8"
-        lightgray: "#e5e5e5"
-        gray: "#727272"
-        darkgray: "#4e4e4e"
-        dark: "#2b2b2b"
-        secondary: "#284b63"
-        tertiary: "#587971"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#fff23688"
+        light: "#c2bd96"
+        lightgray: "#aca884"
+        gray: "#5a5239"
+        darkgray: "#3a3423"
+        dark: "#241f14"
+        secondary: "#7e321c"
+        tertiary: "#848c5e"
+        highlight: transparent
+        textHighlight: "#8c854a40"
       darkMode:
-        light: "#161618"
-        lightgray: "#393639"
-        gray: "#7f7f7f"
-        darkgray: "#d4d4d4"
-        dark: "#ebebec"
-        secondary: "#7b97aa"
-        tertiary: "#84a59d"
-        highlight: rgba(143, 159, 169, 0.15)
-        textHighlight: "#b3aa0288"
+        light: "#222820"
+        lightgray: "#363e33"
+        gray: "#868e7e"
+        darkgray: "#cdd2c0"
+        dark: "#e2e6d6"
+        secondary: "#e37349"
+        tertiary: "#6c7a5c"
+        highlight: transparent
+        textHighlight: "#9aa86a38"
   links:
     markdownLinkResolution: shortest
   contentIndex:
@@ -105,7 +105,7 @@ plugins:
     enabled: false
     order: 92
   - source: "@quartz-themes/core"
-    enabled: true
+    enabled: false
     order: 1
     options:
       theme: Wikipedia
