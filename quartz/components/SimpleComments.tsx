@@ -30,6 +30,7 @@ export default ((opts: Options) => {
 #simple-comments { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--lightgray); }
 #simple-comments h3 { margin: 0 0 1rem; }
 #simple-comments { margin-top: 2rem; }
+#simple-comments .sc-comment { padding: 0.75rem 0; border-bottom: 1px solid var(--lightgray); }
 #simple-comments .sc-meta { font-size: 0.85rem; color: var(--gray); margin-bottom: 0.25rem; }
 #simple-comments .sc-meta strong { color: var(--darkgray); }
 #simple-comments .sc-body { white-space: pre-wrap; overflow-wrap: anywhere; color: var(--darkgray); }
