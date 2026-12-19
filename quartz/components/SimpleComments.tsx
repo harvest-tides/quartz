@@ -127,7 +127,7 @@ async function scInit() {
   hp.type = "text"; hp.name = "website"; hp.tabIndex = -1; hp.autocomplete = "off"
   hpWrap.appendChild(hp)
 
-  var btn = scEl("button", null, "Publish and Be Damned")
+  var btn = scEl("button", null, "Publish")
   btn.type = "submit"
   var msg = scEl("div", "sc-status")
 
