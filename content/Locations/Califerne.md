@@ -1,1 +1,0 @@
-Califerne, a place bearing no relationship at all to the real-world California, is where all the unwanted 18th century stereotypes about the French are exiled.

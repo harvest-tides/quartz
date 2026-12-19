@@ -1,1 +1,0 @@
-The Charge of the Dark Brigade was the only successful cavalry charge in the [[Milk War]].
