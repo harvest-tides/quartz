@@ -1,13 +1,13 @@
 @use "./variables.scss" as *;
 
 @media all and (max-width: 800px) {
-  #quartz-body {
+  .page > #quartz-body {
     grid-template-areas:
       "grid-sidebar-left"
       "grid-header"
       "grid-sidebar-right"
       "grid-center"
-      "grid-footer";
+      "grid-footer" !important;
   }
 }
 
