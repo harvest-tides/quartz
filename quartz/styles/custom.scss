@@ -22,6 +22,8 @@
     margin-bottom: 1rem;
   }
 
+  /* hide the other right-sidebar widgets on mobile */
+  .sidebar.right > .graph,
   .sidebar.right > .backlinks {
     display: none;
   }
@@ -31,6 +33,8 @@
     flex: none;
   }
 }
+
+
 
 // 1. Slightly larger body text
 article p,
