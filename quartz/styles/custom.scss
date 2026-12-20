@@ -35,3 +35,70 @@ article a {
 .center > hr {
   display: none;
 }
+
+
+@use "./base.scss";
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+
+/* 1. Magazine-Style Pull Quote for Quartz Articles */
+article blockquote {
+  position: relative;
+  border-left: none !important;
+  background-color: transparent !important;
+  margin: 2.4em auto !important;
+  padding: 1.6em 2.5em !important;
+  max-width: 100%;
+  text-align: left;
+  font-family: "EB Garamond", Garamond, serif;
+  font-size: 1.1em; /* Slightly bumped up to match EB Garamond's smaller x-height */
+  color: var(--darkgray);
+  border-top: 1px solid var(--lightgray);
+  border-bottom: 1px solid var(--lightgray);
+}
+
+/* 2. Oversized decorative opening quotation mark */
+article blockquote::before {
+  content: "“";
+  position: absolute;
+  top: -0.22em;
+  left: 0%;
+  transform: translateX(-50%);
+  font-family: "EB Garamond", Garamond, serif;
+  font-size: 3.8em;
+  font-style: normal;
+  line-height: 1;
+  color: var(--secondary); /* Matches your Quartz link/accent color */
+  background-color: var(--light); /* Masks the top border behind the quote mark */
+  padding: 0 0.25em;
+}
+
+/* 3. Right-aligned source at the bottom (triggers when there is a 2nd paragraph) */
+article blockquote p:last-child:not(:first-child) {
+  margin-top: 0.8em;
+  margin-bottom: 0;
+  text-align: right;
+  font-size: 0.9em;
+  color: var(--gray);
+}
+
+/* 4. Clean spacing for single-paragraph quotes with no source */
+article blockquote p:only-child {
+  margin-bottom: 0;
+}
+
+/* 5. Keep standard callouts (> [!quote]) unaffected */
+article .callout blockquote,
+article blockquote.callout {
+  border: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-align: left;
+  font-family: var(--bodyFont);
+  font-size: 1rem;
+  color: inherit;
+}
+
+article .callout blockquote::before,
+article blockquote.callout::before {
+  content: none !important;
+}
