@@ -2,17 +2,16 @@
 
 @media all and (max-width: 800px) {
   .page > #quartz-body {
-    grid-template-areas:
-      "grid-sidebar-left"
-      "grid-header"
-      "grid-sidebar-right"
-      "grid-center"
-      "grid-footer" !important;
+    display: flex !important;
+    flex-direction: column;
   }
+  .page > #quartz-body > .sidebar.left   { order: 1; }
+  .page > #quartz-body > .sidebar.right  { order: 2; }
+  .page > #quartz-body > .center         { order: 3; }
+  .page > #quartz-body > footer          { order: 4; }
 }
 
 @media all and (max-width: 800px) {
-  .sidebar.right .graph,
   .sidebar.right .backlinks { display: none; }
 }
 
