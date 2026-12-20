@@ -2,6 +2,30 @@
 publish: true
 created: 2026-12-08T05:09:40.484Z
 modified: 2026-12-19T21:45:41.719Z
+published: 2026-12-19T21:45:41.719Z
+infobox:
+  title: Quarnish War of Dependence
+  fields:
+    - Date: 1406–1410
+    - Location: South Coast
+    - Result: Quarnish... victory?
+    - Outcomes: |-
+        [[Quarne]] made a province of the [[Peronium Empire]] 
+        Effective Quarnish independence
+    - section: Belligerents
+    - Aggressor: "[[Quarne]]"
+    - Defender: "[[Peronium Empire]]"
+    - section: Commanders
+    - Peronia:
+        - "[[Laelius II]] #"
+        - "[[Laelius III]]"
+    - Quarne: Various
+  showTags: false
+  graphLinks:
+    - "[[Quarne]]"
+    - "[[Peronium Empire]]"
+    - "[[Laelius II]]"
+    - "[[Laelius III]]"
 ---
 
 The Quarnish War of Dependence (1406–1410), also known as me having a terrible sense of humour, was a war fought between the [[Peronium Empire]] and its colony of [[Quarne]]. 
