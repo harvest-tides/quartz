@@ -1,5 +1,6 @@
 @use "./variables.scss" as *;
 
+/* ---------- Mobile (up to 800px): single column, infobox above article ---------- */
 @media all and (max-width: 800px) {
   .page > #quartz-body {
     display: flex !important;
@@ -11,7 +12,35 @@
   .page > #quartz-body > footer          { order: 4; }
 }
 
-@media all and (max-width: 800px) {
+/* ---------- Tablet (801px to 1200px): left column, infobox above article ---------- */
+@media all and (min-width: 801px) and (max-width: 1200px) {
+  .page > #quartz-body {
+    grid-template-areas: none !important;
+  }
+  .page > #quartz-body > .sidebar.left {
+    grid-area: auto !important;
+    grid-column: 1 !important;
+    grid-row: 1 / span 3 !important;
+  }
+  .page > #quartz-body > .sidebar.right {
+    grid-area: auto !important;
+    grid-column: 2 !important;
+    grid-row: 1 !important;
+  }
+  .page > #quartz-body > .center {
+    grid-area: auto !important;
+    grid-column: 2 !important;
+    grid-row: 2 !important;
+  }
+  .page > #quartz-body > footer {
+    grid-area: auto !important;
+    grid-column: 2 !important;
+    grid-row: 3 !important;
+  }
+}
+
+/* ---------- Shared: right sidebar holds only the infobox, stacked and full width ---------- */
+@media all and (max-width: 1200px) {
   .page > #quartz-body > .sidebar.right {
     flex-direction: column;
     align-items: stretch;
@@ -22,8 +51,8 @@
     margin-bottom: 1rem;
   }
 
-  /* hide the other right-sidebar widgets on mobile */
   .sidebar.right > .graph,
+  .sidebar.right > .toc,
   .sidebar.right > .backlinks {
     display: none;
   }
